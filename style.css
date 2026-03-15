@@ -1,0 +1,46 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.container {
+    background: white;
+    padding: 2.5rem;
+    border-radius: 25px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    text-align: center;
+    max-width: 450px;
+    width: 85%;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 1rem;
+}
+
+.excusa-contenedor {
+    background: #fff5f5;
+    padding: 30px;
+    border-radius: 15px;
+    border: 2px dashed #f5576c;
+    margin: 20px 0;
+}
+
+#excuse {
+    font-size: 1.3rem;
+    color: #444;
+    font-style: italic;
+    margin: 0;
+}
+
+.instruction {
+    font-size: 0.8rem;
+    color: #888;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
